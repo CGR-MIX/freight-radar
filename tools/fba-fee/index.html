@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amazon FBA Fee Estimator (US / EU / JP)</title>
+<meta name="description" content="Estimate Amazon referral and FBA fulfilment fees across US, Germany, UK and Japan before you set a price.">
+<link rel="canonical" href="https://CGR-MIX.github.io/freight-radar/tools/fba-fee/">
+<meta name="robots" content="index,follow">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","name":"FreightRadar","url":"https://CGR-MIX.github.io/freight-radar/","description":"Freight data for cross-border shippers"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://CGR-MIX.github.io/freight-radar/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://CGR-MIX.github.io/freight-radar/tools/"},{"@type":"ListItem","position":3,"name":"FBA fee estimator","item":"https://CGR-MIX.github.io/freight-radar/tools/fba-fee/"}]}]</script>
+<link rel="stylesheet" href="/freight-radar/css/style.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="/freight-radar/">Freight<span>Radar</span></a><nav><a href="/freight-radar/lanes/">Routes</a><a href="/freight-radar/ports/">Ports</a><a href="/freight-radar/hs-codes/">HS Codes</a><a href="/freight-radar/tools/">Tools</a></nav></header>
+<main>
+<nav class="crumbs"><a href="/freight-radar/">Home</a> / <a href="/freight-radar/tools/">Tools</a> / <span>FBA fee estimator</span></nav>
+<article>
+  <header class="page-head"><h1>Amazon FBA fee estimator</h1><p class="lede">Estimate referral and fulfilment fees across the US, Germany, UK and Japan marketplaces. Figures are simplified for planning, not a quote.</p></header>
+  <form id="fba-form" class="tool-form">
+    <div class="field"><label for="mp">Marketplace</label><select id="mp"><option value="US">United States</option><option value="DE">Germany</option><option value="UK">United Kingdom</option><option value="JP">Japan</option></select></div>
+    <div class="field"><label for="price">Sale price (USD)</label><input id="price" type="number" min="0" step="0.01" value="29.99"></div>
+    <div class="field"><label for="size">Size tier</label><select id="size"><option value="small">Standard small</option><option value="large">Standard large</option></select></div>
+    <button type="button" id="fba-calc">Estimate</button>
+  </form>
+  <div id="fba-out" class="tool-result" aria-live="polite"></div>
+  <section><h2>Reading the estimate</h2><p>Referral fees are a percentage of the sale price; fulfilment fees depend on size tier and marketplace. The estimate excludes storage, inbound placement and advertising, which are the three costs sellers usually underestimate.</p></section>
+</article>
+<script src="/freight-radar/js/tools.js"></script></main>
+<footer class="site-footer">
+  <p>FreightRadar publishes route-level freight data for cross-border shippers. Rates are indicative and refreshed weekly.</p>
+  <p><a href="/freight-radar/methodology/">Methodology</a> · <a href="/freight-radar/about/">About</a> · <a href="/freight-radar/sitemap.xml">Sitemap</a></p>
+</footer>
+</body></html>

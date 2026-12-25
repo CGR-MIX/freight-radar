@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Methodology — How FreightRadar Rates Work</title>
+<meta name="description" content="How FreightRadar derives rate ranges, transit windows and LCL reference pricing.">
+<link rel="canonical" href="https://CGR-MIX.github.io/freight-radar/methodology/">
+<meta name="robots" content="index,follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://CGR-MIX.github.io/freight-radar/"},{"@type":"ListItem","position":2,"name":"Methodology","item":"https://CGR-MIX.github.io/freight-radar/methodology/"}]}</script>
+<link rel="stylesheet" href="/freight-radar/css/style.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="/freight-radar/">Freight<span>Radar</span></a><nav><a href="/freight-radar/lanes/">Routes</a><a href="/freight-radar/ports/">Ports</a><a href="/freight-radar/hs-codes/">HS Codes</a><a href="/freight-radar/tools/">Tools</a></nav></header>
+<main>
+<nav class="crumbs"><a href="/freight-radar/">Home</a> / <span>Methodology</span></nav>
+<article class="prose">
+  <h1>Methodology</h1>
+  <p>Every number on this site traces back to a rule, not to a guess. This page documents those rules so the data can be challenged.</p>
+  <h2>Rate ranges</h2>
+  <p>Each lane carries a base 40HQ rate in USD. The published range is ±12% around that base, which is roughly the spread observed between spot and contract pricing on the same lane in the same week.</p>
+  <h2>Transit windows</h2>
+  <p>Transit is the sum of origin handling, ocean leg and destination availability. A transshipment lane adds roughly a week over a direct service.</p>
+  <h2>LCL reference</h2>
+  <p>LCL per-CBM figures derive from the 40HQ base divided by 68 CBM and marked up 35% for CFS handling. Above roughly 15 CBM a full container is usually cheaper.</p>
+  <h2>Refresh cadence</h2>
+  <p>Indicative rates refresh weekly. Port and route structure refresh only when the underlying schedule data changes.</p>
+</article></main>
+<footer class="site-footer">
+  <p>FreightRadar publishes route-level freight data for cross-border shippers. Rates are indicative and refreshed weekly.</p>
+  <p><a href="/freight-radar/methodology/">Methodology</a> · <a href="/freight-radar/about/">About</a> · <a href="/freight-radar/sitemap.xml">Sitemap</a></p>
+</footer>
+</body></html>

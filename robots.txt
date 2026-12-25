@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://CGR-MIX.github.io/freight-radar/sitemap.xml

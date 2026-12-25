@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About FreightRadar</title>
+<meta name="description" content="How FreightRadar builds route-level freight data from a single structured dataset.">
+<link rel="canonical" href="https://CGR-MIX.github.io/freight-radar/about/">
+<meta name="robots" content="index,follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://CGR-MIX.github.io/freight-radar/"},{"@type":"ListItem","position":2,"name":"About","item":"https://CGR-MIX.github.io/freight-radar/about/"}]}</script>
+<link rel="stylesheet" href="/freight-radar/css/style.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="/freight-radar/">Freight<span>Radar</span></a><nav><a href="/freight-radar/lanes/">Routes</a><a href="/freight-radar/ports/">Ports</a><a href="/freight-radar/hs-codes/">HS Codes</a><a href="/freight-radar/tools/">Tools</a></nav></header>
+<main>
+<nav class="crumbs"><a href="/freight-radar/">Home</a> / <span>About</span></nav>
+<article class="prose">
+  <h1>About FreightRadar</h1>
+  <p>FreightRadar is a demonstration project. It exists to show how a data-driven programmatic SEO system works end to end: one structured dataset generates every route page, every table and every FAQ block, so a new port or a new lane is a data entry rather than a writing task.</p>
+  <h2>How the site is built</h2>
+  <p>The generator in <code>scripts/build.mjs</code> reads a single source of truth (<code>data.mjs</code>) and emits 42 lane pages, 30 port pages, 20 HS code pages and three tools. Structure comes from templates; facts come from data.</p>
+  <h2>What is real and what is indicative</h2>
+  <p>Port names, UN/LOCODEs and the shape of the route network are real. Rates and transit windows are indicative and refreshed weekly — they are modelled from carrier schedules and public indices, not live quotes.</p>
+  <h2>Why publish a range instead of a number</h2>
+  <p>A single number invites a buyer to anchor on it. A range plus a stated methodology is more useful and more honest, and it is what a good freight desk will give you anyway.</p>
+</article></main>
+<footer class="site-footer">
+  <p>FreightRadar publishes route-level freight data for cross-border shippers. Rates are indicative and refreshed weekly.</p>
+  <p><a href="/freight-radar/methodology/">Methodology</a> · <a href="/freight-radar/about/">About</a> · <a href="/freight-radar/sitemap.xml">Sitemap</a></p>
+</footer>
+</body></html>

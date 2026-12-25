@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volumetric Weight Calculator — Air &amp; Express</title>
+<meta name="description" content="Free volumetric weight calculator for air freight (÷6000) and express (÷5000). Finds chargeable weight from carton dimensions.">
+<link rel="canonical" href="https://CGR-MIX.github.io/freight-radar/tools/volumetric-weight/">
+<meta name="robots" content="index,follow">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","name":"FreightRadar","url":"https://CGR-MIX.github.io/freight-radar/","description":"Freight data for cross-border shippers"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://CGR-MIX.github.io/freight-radar/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://CGR-MIX.github.io/freight-radar/tools/"},{"@type":"ListItem","position":3,"name":"Volumetric weight","item":"https://CGR-MIX.github.io/freight-radar/tools/volumetric-weight/"}]}]</script>
+<link rel="stylesheet" href="/freight-radar/css/style.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="/freight-radar/">Freight<span>Radar</span></a><nav><a href="/freight-radar/lanes/">Routes</a><a href="/freight-radar/ports/">Ports</a><a href="/freight-radar/hs-codes/">HS Codes</a><a href="/freight-radar/tools/">Tools</a></nav></header>
+<main>
+<nav class="crumbs"><a href="/freight-radar/">Home</a> / <a href="/freight-radar/tools/">Tools</a> / <span>Volumetric weight</span></nav>
+<article>
+  <header class="page-head"><h1>Volumetric weight calculator</h1><p class="lede">Air freight and express charge on chargeable weight, which is the greater of actual and volumetric weight. Enter carton dimensions to see which one applies.</p></header>
+  <form id="vw-form" class="tool-form">
+    <div class="field"><label for="l">Length (cm)</label><input id="l" type="number" min="1" step="0.1" value="60"></div>
+    <div class="field"><label for="w">Width (cm)</label><input id="w" type="number" min="1" step="0.1" value="40"></div>
+    <div class="field"><label for="h">Height (cm)</label><input id="h" type="number" min="0.1" step="0.1" value="40"></div>
+    <div class="field"><label for="aw">Actual weight (kg)</label><input id="aw" type="number" min="0.1" step="0.1" value="18"></div>
+    <div class="field"><label for="mode">Mode</label><select id="mode"><option value="air">Air freight (÷6000)</option><option value="express">Express (÷5000)</option></select></div>
+    <button type="button" id="vw-calc">Calculate</button>
+  </form>
+  <div id="vw-out" class="tool-result" aria-live="polite"></div>
+  <section><h2>How chargeable weight works</h2><p>Carriers divide volume by a divisor to get volumetric weight. Air freight uses 6000, express couriers use 5000 — which is why the same box is more expensive by express. If volumetric weight exceeds actual weight, the shipment is billed on volume.</p></section>
+</article>
+<script src="/freight-radar/js/tools.js"></script></main>
+<footer class="site-footer">
+  <p>FreightRadar publishes route-level freight data for cross-border shippers. Rates are indicative and refreshed weekly.</p>
+  <p><a href="/freight-radar/methodology/">Methodology</a> · <a href="/freight-radar/about/">About</a> · <a href="/freight-radar/sitemap.xml">Sitemap</a></p>
+</footer>
+</body></html>
